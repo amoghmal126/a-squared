@@ -1,7 +1,7 @@
 # A² Programming Language
 
 **A² (A-squared)** is a lightweight, C-style interpreted language built in Java.
-It’s designed to teach compiler and interpreter design with familiar curly-brace syntax and simple semantics.
+It’s designed to teach compiler and interpreter design with familiar curly-brace syntax and simple semantics.l
 
 ## Features
 
